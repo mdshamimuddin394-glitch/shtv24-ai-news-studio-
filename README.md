@@ -2,11 +2,10 @@
 
 An AI-powered automated news platform for Bangladesh with global PayPal integration.
 
-## 🚀 Live Demo
-[Your Vercel / Netlify Link Here]
+## 🚀 Live Demo।  https://shtv24.com/ 
 
 ## 🎥 Demo Video
-[Your YouTube Demo Video Link Here - 3 min]
+https://www.youtube.com/@SHTV24
 
 ## ✨ Features
 - AI generates news automatically
