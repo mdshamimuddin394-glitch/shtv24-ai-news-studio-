@@ -25,4 +25,5 @@ This project uses PayPal for subscription and payments for international users.
 MIT License - Copyright (c) 2026 SHTV24
 
 ## 👨‍💻 Author
-mdshamimuddin394-glitch
+mdshamimuddin394-glitch 🔴 Live News: www.shtv24.xyz
+SH TV 24 - সিলেটের সব খবর
