@@ -5,7 +5,7 @@ An AI-powered automated news platform for Bangladesh with global PayPal integrat
 ## 🚀 Live Demo।  https://shtv24.com/ 
 
 ## 🎥 Demo Video
-https://www.youtube.com/@SHTV24
+https://www.youtube.com/@SHTV24NEWSBD
 
 ## ✨ Features
 - AI generates news automatically
